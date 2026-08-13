@@ -303,19 +303,10 @@ cd 'C:\Users\zy\Desktop\应急响应工具\windows-ir-gui\web'
 npm run build
 ```
 
-## Linux 采集脚本
 
-Linux 侧脚本位于：
-
-```text
-linux-ir\ir_linux_collect.sh
 ```
 
-示例：
 
-```bash
-bash ir_linux_collect.sh --out ./ir-run --days 7 --web-root "/var/www /srv/www /usr/share/nginx/html" --max-log-lines 5000
-```
 
 输出内容：
 
@@ -323,17 +314,7 @@ bash ir_linux_collect.sh --out ./ir-run --days 7 --web-root "/var/www /srv/www /
 - `findings.tsv`：结构化发现。
 - `report.html`：HTML 应急响应报告。
 
-Linux 排查覆盖：
 
-- UID 0 特权用户。
-- 可远程登录用户。
-- sudo 权限。
-- SSH authorized_keys。
-- 登录成功/失败日志。
-- 进程、网络连接、监听端口。
-- crontab、systemd、rc.local、profile/bashrc。
-- 临时目录、SUID/SGID、WebShell 关键字。
-- Rootkit 检测辅助信息。
 
 ## 项目结构
 
@@ -344,8 +325,6 @@ Linux 排查覆盖：
 ├─ windows-ir-gui
 │  ├─ cmd\irgui                    # Go 后端、采集、分析、报告、工具箱
 │  └─ web                           # React/Vite 前端
-├─ linux-ir
-│  └─ ir_linux_collect.sh           # Linux 应急采集脚本
 ├─ scripts
 │  └─ build_windows_single_exe.ps1  # 单文件 exe 构建脚本
 ├─ docs\images                      # README 截图资源
